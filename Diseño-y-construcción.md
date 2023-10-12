@@ -56,7 +56,6 @@ C4Context
 ## Diagramas de clases de entidades UML
 
 ### Módulo 1
-
-
+Ejemplo de diagrama de clases almacenado en git y renderizado por PlantUML
 
 ![Class Diagram](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/Zingam/Markdown-Document-UML-Use-Test/master/UML/Instance.puml)
